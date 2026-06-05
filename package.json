@@ -1,0 +1,37 @@
+{
+  "name": "declaude",
+  "version": "0.1.0",
+  "description": "Reword words and phrases commonly used by LLMs into plainer, more common language — an installable Claude Code agent skill.",
+  "bin": {
+    "declaude": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.7.0"
+  },
+  "license": "Unlicense",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zgeoff/declaude.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zgeoff/declaude/issues"
+  },
+  "homepage": "https://github.com/zgeoff/declaude#readme",
+  "keywords": [
+    "claude-code",
+    "agent-skill",
+    "skill",
+    "writing",
+    "editing",
+    "plain-language"
+  ]
+}
